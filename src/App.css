@@ -1,0 +1,11 @@
+@import "tailwindcss";
+
+
+.navshow{
+    right: 0;
+
+}
+.navhidden{
+    right: -100%;
+    
+}
